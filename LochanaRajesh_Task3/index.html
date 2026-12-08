@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin.">
+  <title>Temperature Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="converter">
+    <header class="converter-header">
+      <h1>Temperature Converter</h1>
+      <p>Convert between Celsius, Fahrenheit and Kelvin.</p>
+    </header>
+
+    <form id="converter-form" novalidate>
+      <div class="form-row">
+        <div class="field field-value">
+          <label for="temperature">Temperature value</label>
+          <input type="text" id="temperature" inputmode="decimal" placeholder="e.g. 25" autocomplete="off" aria-describedby="error-message">
+        </div>
+
+        <div class="field field-unit">
+          <label for="unit">From unit</label>
+          <select id="unit">
+            <option value="celsius">Celsius (&deg;C)</option>
+            <option value="fahrenheit">Fahrenheit (&deg;F)</option>
+            <option value="kelvin">Kelvin (K)</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="error-message" class="error" role="alert" hidden></p>
+
+      <button type="submit" id="convert-btn" class="convert-btn">Convert</button>
+    </form>
+
+    <section class="results" aria-live="polite">
+      <div class="result-card" id="card-celsius">
+        <span class="result-label">Celsius</span>
+        <span class="result-value" id="result-celsius">--</span>
+      </div>
+      <div class="result-card" id="card-fahrenheit">
+        <span class="result-label">Fahrenheit</span>
+        <span class="result-value" id="result-fahrenheit">--</span>
+      </div>
+      <div class="result-card" id="card-kelvin">
+        <span class="result-label">Kelvin</span>
+        <span class="result-value" id="result-kelvin">--</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
